@@ -115,8 +115,8 @@
 
       } else {
         // Desktop style: Render the game canvas container in a window that can be maximized to fullscreen:
-        fullscreenContainer.style.width = "960px";
-        fullscreenContainer.style.height = "600px";
+        // Ici le jeu remplit toute la fenetre du navigateur pour que le texte reste lisible.
+        document.querySelector("#unity-container").className = "unity-desktop unity-fill";
       }
 
 
